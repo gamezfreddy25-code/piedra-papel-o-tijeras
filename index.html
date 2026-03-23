@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego Digital - Arcade: Piedra, Papel o Tijera</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="arcade-container">
+        <header class="game-header">
+            <h1>PIEDRA, PAPEL O TIJERA</h1>
+            <p>-- Base teórica principal: Curso de Programación Básica de Platzi --</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-box box-blue">
+                <h2>JUGADOR</h2>
+                <span id="puntos-jugador">0</span>
+            </div>
+            <div class="score-box box-yellow">
+                <h2>EMPATES</h2>
+                <span id="puntos-empate">0</span>
+            </div>
+            <div class="score-box box-red">
+                <h2>COMPUTADORA</h2>
+                <span id="puntos-pc">0</span>
+            </div>
+        </section>
+
+        <section class="battle-arena">
+            <h2 id="mensaje-resultado">HAZ TU ELECCIÓN</h2>
+            <div class="fighters-row">
+                <div class="fighter-display" id="visual-jugador">❔</div>
+                <div class="vs-badge">VS</div>
+                <div class="fighter-display" id="visual-pc">❔</div>
+            </div>
+        </section>
+
+        <section class="controls">
+            <button class="btn-arcade" onclick="jugar(1)">🗻 PIEDRA</button>
+            <button class="btn-arcade" onclick="jugar(2)">🧻 PAPEL</button>
+            <button class="btn-arcade" onclick="jugar(3)">✂️ TIJERA</button>
+        </section>
+
+        <button class="btn-reset" onclick="reiniciar()">REINICIAR MARCADOR</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
